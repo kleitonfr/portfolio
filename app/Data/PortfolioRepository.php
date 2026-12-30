@@ -145,7 +145,7 @@ class PortfolioRepository implements PortfolioRepositoryInterface
                     ['tipo' => 'repo', 'titulo' => 'hono-api-worker', 'desc' => 'API em Hono para Cloudflare Workers, com Drizzle.', 'url' => 'https://github.com/kleitonfr/hono-api-worker'],
                 ]],
                 ['id' => 'nestjs',     'nome' => 'NestJS',     'grupo' => 'backend',  'x' => 25, 'y' => 58, 'mx' => 64, 'my' => 15, 'desc' => 'APIs em Node com arquitetura modular.', 'liga' => ['python', 'typescript', 'mysql']],
-                ['id' => 'python',     'nome' => 'Python',     'grupo' => 'backend',  'x' => 11, 'y' => 64, 'mx' => 28, 'my' => 16, 'desc' => 'Scripts, automação e tratamento de dados.', 'liga' => ['php'], 'links' => [
+                ['id' => 'python',     'nome' => 'Python',     'grupo' => 'backend',  'x' => 11, 'y' => 64, 'mx' => 28, 'my' => 16, 'desc' => 'Scripts, automação e tratamento de dados.', 'liga' => ['php', 'pandas', 'pyspark'], 'links' => [
                     ['tipo' => 'repo', 'titulo' => 'apache-spark-rdd', 'desc' => 'Estudos de Apache Spark e PySpark com RDDs.', 'url' => 'https://github.com/kleitonfr/apache-spark-rdd'],
                     ['tipo' => 'repo', 'titulo' => 'dashboard_ecommerce_analysis', 'desc' => 'Análise e visualização de dados de e-commerce.', 'url' => 'https://github.com/kleitonfr/dashboard_ecommerce_analysis'],
                 ]],
@@ -171,6 +171,14 @@ class PortfolioRepository implements PortfolioRepositoryInterface
                 ['id' => 'sqlite',     'nome' => 'SQLite',     'grupo' => 'dados',    'x' => 33, 'y' => 86, 'mx' => 24, 'my' => 54, 'desc' => 'Banco leve e embutido — é o que roda este portfólio.', 'liga' => [], 'links' => [
                     ['tipo' => 'repo', 'titulo' => 'portfolio', 'desc' => 'O código deste site.', 'url' => 'https://github.com/kleitonfr/portfolio'],
                 ]],
+
+                ['id' => 'pandas',       'nome' => 'pandas',       'grupo' => 'dados',    'x' => 23, 'y' => 73, 'mx' => 22, 'my' => 47, 'desc' => 'Limpeza, tratamento e análise exploratória em Python.', 'liga' => ['python', 'pyspark']],
+                ['id' => 'pyspark',      'nome' => 'PySpark',      'grupo' => 'dados',    'x' => 16, 'y' => 88, 'mx' => 22, 'my' => 58, 'desc' => 'Processamento distribuído de dados com Apache Spark.', 'liga' => ['pandas', 'bigquery'], 'links' => [
+                    ['tipo' => 'repo', 'titulo' => 'apache-spark-rdd', 'desc' => 'Estudos de Apache Spark e PySpark com RDDs.', 'url' => 'https://github.com/kleitonfr/apache-spark-rdd'],
+                ]],
+                ['id' => 'bigquery',     'nome' => 'BigQuery',     'grupo' => 'dados',    'x' => 69, 'y' => 80, 'mx' => 78, 'my' => 47, 'desc' => 'SQL analítico em escala no Google Cloud.', 'liga' => ['google-cloud', 'looker-studio']],
+                ['id' => 'google-cloud', 'nome' => 'Google Cloud', 'grupo' => 'dados',    'x' => 68, 'y' => 93, 'mx' => 50, 'my' => 52, 'desc' => 'Nuvem do Google para dados e análise.', 'liga' => ['bigquery'], 'projetos' => ['analise-citi-bike', 'ia-e-desenvolvimento']],
+                ['id' => 'looker-studio','nome' => 'Looker Studio','grupo' => 'dados',    'x' => 54, 'y' => 91, 'mx' => 78, 'my' => 58, 'desc' => 'Painéis interativos para explorar e apresentar dados.', 'liga' => ['bigquery']],
 
                 // Versionamento e deploy
                 ['id' => 'git',        'nome' => 'Git',        'grupo' => 'devops',   'x' => 79, 'y' => 32, 'mx' => 22, 'my' => 66, 'desc' => 'Versionamento do código.', 'liga' => ['github']],
